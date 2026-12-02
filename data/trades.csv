@@ -654,3 +654,4 @@ time,agent,action,symbol,shares,price,total,trade_pnl,reason
 2026-11-20 20:51,MA Crossover,SELL,PG,1,169.51,169.51,2.99,PG's 10-hour average ($169.73) dropped below its 30-hour average ($170.60). This crossover is a classic bearish signal — the short-term trend has turned down.
 2026-11-20 20:51,MA Crossover,SELL,PEP,1,140.24,140.24,-3.09,PEP's 10-hour average ($140.89) dropped below its 30-hour average ($141.70). This crossover is a classic bearish signal — the short-term trend has turned down.
 2026-11-20 20:51,MA Crossover,SELL,KO,1,96.935,96.93,2.44,KO's 10-hour average ($97.02) dropped below its 30-hour average ($97.76). This crossover is a classic bearish signal — the short-term trend has turned down.
+2026-12-02 15:56,Momentum Agent,SELL,WMT,1,128.11,128.11,0.67,WMT lost momentum: down 1.67% over the last 10 hours. Selling to avoid further losses.

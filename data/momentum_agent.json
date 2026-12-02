@@ -1,13 +1,8 @@
 {
   "name": "Momentum Agent",
-  "cash": 495.83338928222656,
+  "cash": 623.9433898925781,
   "starting_capital": 600.0,
-  "positions": {
-    "WMT": {
-      "shares": 1,
-      "avg_price": 127.44000244140625
-    }
-  },
+  "positions": {},
   "trades": [
     {
       "time": "2026-04-20T15:22:16.486506",
@@ -2031,6 +2026,16 @@
       "total": 96.93499755859375,
       "reason": "KO dropped out of the top 5 momentum stocks (current momentum: 0.57%). Rotating into stronger performers.",
       "trade_pnl": -2.23
+    },
+    {
+      "time": "2026-12-02T15:56:39.575500",
+      "action": "SELL",
+      "symbol": "WMT",
+      "shares": 1,
+      "price": 128.11000061035156,
+      "total": 128.11000061035156,
+      "reason": "WMT lost momentum: down 1.67% over the last 10 hours. Selling to avoid further losses.",
+      "trade_pnl": 0.67
     }
   ]
 }
