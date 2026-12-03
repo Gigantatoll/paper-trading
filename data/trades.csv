@@ -656,3 +656,4 @@ time,agent,action,symbol,shares,price,total,trade_pnl,reason
 2026-11-20 20:51,MA Crossover,SELL,KO,1,96.935,96.93,2.44,KO's 10-hour average ($97.02) dropped below its 30-hour average ($97.76). This crossover is a classic bearish signal — the short-term trend has turned down.
 2026-12-02 15:56,Momentum Agent,SELL,WMT,1,128.11,128.11,0.67,WMT lost momentum: down 1.67% over the last 10 hours. Selling to avoid further losses.
 2026-12-03 15:25,Momentum Agent,BUY,KO,1,94.77,94.77,,"KO is ranked #5 out of 25 stocks by momentum. It gained 0.71% over the last 10 hours, showing strong upward price pressure."
+2026-12-03 20:25,Momentum Agent,SELL,KO,1,94.8,94.8,0.03,KO lost momentum: down 0.58% over the last 10 hours. Selling to avoid further losses.

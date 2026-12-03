@@ -1,13 +1,8 @@
 {
   "name": "Momentum Agent",
-  "cash": 529.1733932495117,
+  "cash": 623.9733963012695,
   "starting_capital": 600.0,
-  "positions": {
-    "KO": {
-      "shares": 1,
-      "avg_price": 94.7699966430664
-    }
-  },
+  "positions": {},
   "trades": [
     {
       "time": "2026-04-20T15:22:16.486506",
@@ -2050,6 +2045,16 @@
       "price": 94.7699966430664,
       "total": 94.7699966430664,
       "reason": "KO is ranked #5 out of 25 stocks by momentum. It gained 0.71% over the last 10 hours, showing strong upward price pressure."
+    },
+    {
+      "time": "2026-12-03T20:25:16.040511",
+      "action": "SELL",
+      "symbol": "KO",
+      "shares": 1,
+      "price": 94.80000305175781,
+      "total": 94.80000305175781,
+      "reason": "KO lost momentum: down 0.58% over the last 10 hours. Selling to avoid further losses.",
+      "trade_pnl": 0.03
     }
   ]
 }
