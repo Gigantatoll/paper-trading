@@ -659,3 +659,6 @@ time,agent,action,symbol,shares,price,total,trade_pnl,reason
 2026-12-03 20:25,Momentum Agent,SELL,KO,1,94.8,94.8,0.03,KO lost momentum: down 0.58% over the last 10 hours. Selling to avoid further losses.
 2026-12-15 14:54,RSI Agent,BUY,WMT,1,122.45,122.45,,"WMT's RSI is 23.3, which is below 35. RSI below 35 means the stock has been sold off heavily and is considered oversold — statistically likely to bounce back up."
 2026-12-15 14:54,RSI Agent,BUY,PG,1,172.31,172.31,,"PG's RSI is 21.5, which is below 35. RSI below 35 means the stock has been sold off heavily and is considered oversold — statistically likely to bounce back up."
+2026-12-17 18:09,RSI Agent,SELL,BAC,2,46.02,92.04,-2.31,"BAC's RSI climbed to 83.9, above 65. RSI above 65 means the stock is overbought — buyers are exhausted and a pullback is likely. Selling to lock in gains."
+2026-12-17 18:09,RSI Agent,SELL,NFLX,2,60.175,120.35,6.41,"NFLX's RSI climbed to 76.6, above 65. RSI above 65 means the stock is overbought — buyers are exhausted and a pullback is likely. Selling to lock in gains."
+2026-12-17 18:09,MA Crossover,BUY,BAC,2,46.02,92.04,,BAC's 10-hour average price ($45.04) is above its 30-hour average ($44.78). This means short-term momentum is stronger than the longer trend — a bullish signal.

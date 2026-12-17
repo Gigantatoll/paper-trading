@@ -1,19 +1,11 @@
 {
   "name": "RSI Agent",
-  "cash": 1.8166046142578125,
+  "cash": 214.20660400390625,
   "starting_capital": 600.0,
   "positions": {
-    "BAC": {
-      "shares": 2,
-      "avg_price": 47.17499923706055
-    },
     "MRK": {
       "shares": 1,
       "avg_price": 133.67999267578125
-    },
-    "NFLX": {
-      "shares": 2,
-      "avg_price": 56.97010040283203
     },
     "WMT": {
       "shares": 1,
@@ -1760,6 +1752,26 @@
       "price": 172.30999755859375,
       "total": 172.30999755859375,
       "reason": "PG's RSI is 21.5, which is below 35. RSI below 35 means the stock has been sold off heavily and is considered oversold \u2014 statistically likely to bounce back up."
+    },
+    {
+      "time": "2026-12-17T18:09:01.622264",
+      "action": "SELL",
+      "symbol": "BAC",
+      "shares": 2,
+      "price": 46.02000045776367,
+      "total": 92.04000091552734,
+      "reason": "BAC's RSI climbed to 83.9, above 65. RSI above 65 means the stock is overbought \u2014 buyers are exhausted and a pullback is likely. Selling to lock in gains.",
+      "trade_pnl": -2.31
+    },
+    {
+      "time": "2026-12-17T18:09:01.631833",
+      "action": "SELL",
+      "symbol": "NFLX",
+      "shares": 2,
+      "price": 60.17499923706055,
+      "total": 120.3499984741211,
+      "reason": "NFLX's RSI climbed to 76.6, above 65. RSI above 65 means the stock is overbought \u2014 buyers are exhausted and a pullback is likely. Selling to lock in gains.",
+      "trade_pnl": 6.41
     }
   ]
 }

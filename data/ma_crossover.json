@@ -1,8 +1,13 @@
 {
   "name": "MA Crossover",
-  "cash": 573.8274345397949,
+  "cash": 481.7874336242676,
   "starting_capital": 600.0,
-  "positions": {},
+  "positions": {
+    "BAC": {
+      "shares": 2,
+      "avg_price": 46.02000045776367
+    }
+  },
   "trades": [
     {
       "time": "2026-04-20T15:22:16.518918",
@@ -2131,6 +2136,15 @@
       "total": 96.93499755859375,
       "reason": "KO's 10-hour average ($97.02) dropped below its 30-hour average ($97.76). This crossover is a classic bearish signal \u2014 the short-term trend has turned down.",
       "trade_pnl": 2.44
+    },
+    {
+      "time": "2026-12-17T18:09:01.636695",
+      "action": "BUY",
+      "symbol": "BAC",
+      "shares": 2,
+      "price": 46.02000045776367,
+      "total": 92.04000091552734,
+      "reason": "BAC's 10-hour average price ($45.04) is above its 30-hour average ($44.78). This means short-term momentum is stronger than the longer trend \u2014 a bullish signal."
     }
   ]
 }
