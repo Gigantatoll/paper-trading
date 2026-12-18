@@ -1,11 +1,15 @@
 {
   "name": "MA Crossover",
-  "cash": 481.7874336242676,
+  "cash": 420.1724319458008,
   "starting_capital": 600.0,
   "positions": {
     "BAC": {
       "shares": 2,
       "avg_price": 46.02000045776367
+    },
+    "NFLX": {
+      "shares": 1,
+      "avg_price": 61.6150016784668
     }
   },
   "trades": [
@@ -2145,6 +2149,15 @@
       "price": 46.02000045776367,
       "total": 92.04000091552734,
       "reason": "BAC's 10-hour average price ($45.04) is above its 30-hour average ($44.78). This means short-term momentum is stronger than the longer trend \u2014 a bullish signal."
+    },
+    {
+      "time": "2026-12-18T17:56:59.469288",
+      "action": "BUY",
+      "symbol": "NFLX",
+      "shares": 1,
+      "price": 61.6150016784668,
+      "total": 61.6150016784668,
+      "reason": "NFLX's 10-hour average price ($60.83) is above its 30-hour average ($59.61). This means short-term momentum is stronger than the longer trend \u2014 a bullish signal."
     }
   ]
 }

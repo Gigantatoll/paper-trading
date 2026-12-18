@@ -1,15 +1,11 @@
 {
   "name": "RSI Agent",
-  "cash": 214.20660400390625,
+  "cash": 336.2466049194336,
   "starting_capital": 600.0,
   "positions": {
     "MRK": {
       "shares": 1,
       "avg_price": 133.67999267578125
-    },
-    "WMT": {
-      "shares": 1,
-      "avg_price": 122.44999694824219
     },
     "PG": {
       "shares": 1,
@@ -1772,6 +1768,16 @@
       "total": 120.3499984741211,
       "reason": "NFLX's RSI climbed to 76.6, above 65. RSI above 65 means the stock is overbought \u2014 buyers are exhausted and a pullback is likely. Selling to lock in gains.",
       "trade_pnl": 6.41
+    },
+    {
+      "time": "2026-12-18T17:56:59.457713",
+      "action": "SELL",
+      "symbol": "WMT",
+      "shares": 1,
+      "price": 122.04000091552734,
+      "total": 122.04000091552734,
+      "reason": "WMT's RSI climbed to 70.6, above 65. RSI above 65 means the stock is overbought \u2014 buyers are exhausted and a pullback is likely. Selling to lock in gains.",
+      "trade_pnl": -0.41
     }
   ]
 }

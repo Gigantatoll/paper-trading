@@ -1,8 +1,13 @@
 {
   "name": "Momentum Agent",
-  "cash": 623.9733963012695,
+  "cash": 500.74339294433594,
   "starting_capital": 600.0,
-  "positions": {},
+  "positions": {
+    "NFLX": {
+      "shares": 2,
+      "avg_price": 61.6150016784668
+    }
+  },
   "trades": [
     {
       "time": "2026-04-20T15:22:16.486506",
@@ -2055,6 +2060,15 @@
       "total": 94.80000305175781,
       "reason": "KO lost momentum: down 0.58% over the last 10 hours. Selling to avoid further losses.",
       "trade_pnl": 0.03
+    },
+    {
+      "time": "2026-12-18T17:56:59.447273",
+      "action": "BUY",
+      "symbol": "NFLX",
+      "shares": 2,
+      "price": 61.6150016784668,
+      "total": 123.2300033569336,
+      "reason": "NFLX is ranked #2 out of 25 stocks by momentum. It gained 3.84% over the last 10 hours, showing strong upward price pressure."
     }
   ]
 }
