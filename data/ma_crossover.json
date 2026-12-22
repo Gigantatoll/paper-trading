@@ -1,6 +1,6 @@
 {
   "name": "MA Crossover",
-  "cash": 420.1724319458008,
+  "cash": 3.5624237060546875,
   "starting_capital": 600.0,
   "positions": {
     "BAC": {
@@ -10,6 +10,18 @@
     "NFLX": {
       "shares": 1,
       "avg_price": 61.6150016784668
+    },
+    "NVDA": {
+      "shares": 1,
+      "avg_price": 135.52999877929688
+    },
+    "WMT": {
+      "shares": 1,
+      "avg_price": 122.26000213623047
+    },
+    "XOM": {
+      "shares": 1,
+      "avg_price": 158.82000732421875
     }
   },
   "trades": [
@@ -2158,6 +2170,33 @@
       "price": 61.6150016784668,
       "total": 61.6150016784668,
       "reason": "NFLX's 10-hour average price ($60.83) is above its 30-hour average ($59.61). This means short-term momentum is stronger than the longer trend \u2014 a bullish signal."
+    },
+    {
+      "time": "2026-12-22T19:45:32.259572",
+      "action": "BUY",
+      "symbol": "NVDA",
+      "shares": 1,
+      "price": 135.52999877929688,
+      "total": 135.52999877929688,
+      "reason": "NVDA's 10-hour average price ($137.66) is above its 30-hour average ($136.69). This means short-term momentum is stronger than the longer trend \u2014 a bullish signal."
+    },
+    {
+      "time": "2026-12-22T19:45:32.262382",
+      "action": "BUY",
+      "symbol": "WMT",
+      "shares": 1,
+      "price": 122.26000213623047,
+      "total": 122.26000213623047,
+      "reason": "WMT's 10-hour average price ($121.95) is above its 30-hour average ($121.00). This means short-term momentum is stronger than the longer trend \u2014 a bullish signal."
+    },
+    {
+      "time": "2026-12-22T19:45:32.264602",
+      "action": "BUY",
+      "symbol": "XOM",
+      "shares": 1,
+      "price": 158.82000732421875,
+      "total": 158.82000732421875,
+      "reason": "XOM's 10-hour average price ($157.66) is above its 30-hour average ($153.57). This means short-term momentum is stronger than the longer trend \u2014 a bullish signal."
     }
   ]
 }
