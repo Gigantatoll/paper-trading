@@ -1,19 +1,11 @@
 {
   "name": "MA Crossover",
-  "cash": 3.5624237060546875,
+  "cash": 142.39742279052734,
   "starting_capital": 600.0,
   "positions": {
-    "BAC": {
-      "shares": 2,
-      "avg_price": 46.02000045776367
-    },
     "NFLX": {
       "shares": 1,
       "avg_price": 61.6150016784668
-    },
-    "NVDA": {
-      "shares": 1,
-      "avg_price": 135.52999877929688
     },
     "WMT": {
       "shares": 1,
@@ -22,6 +14,10 @@
     "XOM": {
       "shares": 1,
       "avg_price": 158.82000732421875
+    },
+    "KO": {
+      "shares": 1,
+      "avg_price": 93.51000213623047
     }
   },
   "trades": [
@@ -2197,6 +2193,35 @@
       "price": 158.82000732421875,
       "total": 158.82000732421875,
       "reason": "XOM's 10-hour average price ($157.66) is above its 30-hour average ($153.57). This means short-term momentum is stronger than the longer trend \u2014 a bullish signal."
+    },
+    {
+      "time": "2026-12-23T19:24:38.270826",
+      "action": "SELL",
+      "symbol": "NVDA",
+      "shares": 1,
+      "price": 138.59500122070312,
+      "total": 138.59500122070312,
+      "reason": "NVDA's 10-hour average ($135.97) dropped below its 30-hour average ($138.24). This crossover is a classic bearish signal \u2014 the short-term trend has turned down.",
+      "trade_pnl": 3.07
+    },
+    {
+      "time": "2026-12-23T19:24:38.273677",
+      "action": "SELL",
+      "symbol": "BAC",
+      "shares": 2,
+      "price": 46.875,
+      "total": 93.75,
+      "reason": "BAC's 10-hour average ($46.59) dropped below its 30-hour average ($46.62). This crossover is a classic bearish signal \u2014 the short-term trend has turned down.",
+      "trade_pnl": 1.71
+    },
+    {
+      "time": "2026-12-23T19:24:38.276111",
+      "action": "BUY",
+      "symbol": "KO",
+      "shares": 1,
+      "price": 93.51000213623047,
+      "total": 93.51000213623047,
+      "reason": "KO's 10-hour average price ($93.46) is above its 30-hour average ($93.17). This means short-term momentum is stronger than the longer trend \u2014 a bullish signal."
     }
   ]
 }

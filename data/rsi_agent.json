@@ -1,17 +1,8 @@
 {
   "name": "RSI Agent",
-  "cash": 336.2466049194336,
+  "cash": 649.4265975952148,
   "starting_capital": 600.0,
-  "positions": {
-    "MRK": {
-      "shares": 1,
-      "avg_price": 133.67999267578125
-    },
-    "PG": {
-      "shares": 1,
-      "avg_price": 172.30999755859375
-    }
-  },
+  "positions": {},
   "trades": [
     {
       "time": "2026-04-20T15:22:16.515089",
@@ -1778,6 +1769,26 @@
       "total": 122.04000091552734,
       "reason": "WMT's RSI climbed to 70.6, above 65. RSI above 65 means the stock is overbought \u2014 buyers are exhausted and a pullback is likely. Selling to lock in gains.",
       "trade_pnl": -0.41
+    },
+    {
+      "time": "2026-12-23T19:24:38.259838",
+      "action": "SELL",
+      "symbol": "PG",
+      "shares": 1,
+      "price": 175.1999969482422,
+      "total": 175.1999969482422,
+      "reason": "PG's RSI climbed to 66.3, above 65. RSI above 65 means the stock is overbought \u2014 buyers are exhausted and a pullback is likely. Selling to lock in gains.",
+      "trade_pnl": 2.89
+    },
+    {
+      "time": "2026-12-23T19:24:38.264181",
+      "action": "SELL",
+      "symbol": "MRK",
+      "shares": 1,
+      "price": 137.97999572753906,
+      "total": 137.97999572753906,
+      "reason": "MRK's RSI climbed to 66.1, above 65. RSI above 65 means the stock is overbought \u2014 buyers are exhausted and a pullback is likely. Selling to lock in gains.",
+      "trade_pnl": 4.3
     }
   ]
 }
