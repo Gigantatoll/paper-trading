@@ -1,17 +1,8 @@
 {
   "name": "Momentum Agent",
-  "cash": 424.08849334716797,
+  "cash": 625.6084938049316,
   "starting_capital": 600.0,
-  "positions": {
-    "NFLX": {
-      "shares": 1,
-      "avg_price": 64.47989654541016
-    },
-    "MRK": {
-      "shares": 1,
-      "avg_price": 138.84500122070312
-    }
-  },
+  "positions": {},
   "trades": [
     {
       "time": "2026-04-20T15:22:16.486506",
@@ -2101,6 +2092,26 @@
       "price": 138.84500122070312,
       "total": 138.84500122070312,
       "reason": "MRK is ranked #4 out of 25 stocks by momentum. It gained 2.07% over the last 10 hours, showing strong upward price pressure."
+    },
+    {
+      "time": "2026-12-29T20:33:40.601946",
+      "action": "SELL",
+      "symbol": "NFLX",
+      "shares": 1,
+      "price": 63.189998626708984,
+      "total": 63.189998626708984,
+      "reason": "NFLX lost momentum: down 2.70% over the last 10 hours. Selling to avoid further losses.",
+      "trade_pnl": -1.29
+    },
+    {
+      "time": "2026-12-29T20:33:40.604252",
+      "action": "SELL",
+      "symbol": "MRK",
+      "shares": 1,
+      "price": 138.3300018310547,
+      "total": 138.3300018310547,
+      "reason": "MRK lost momentum: down 0.02% over the last 10 hours. Selling to avoid further losses.",
+      "trade_pnl": -0.51
     }
   ]
 }

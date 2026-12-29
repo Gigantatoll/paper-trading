@@ -677,3 +677,7 @@ time,agent,action,symbol,shares,price,total,trade_pnl,reason
 2026-12-23 19:24,MA Crossover,BUY,KO,1,93.51,93.51,,KO's 10-hour average price ($93.46) is above its 30-hour average ($93.17). This means short-term momentum is stronger than the longer trend — a bullish signal.
 2026-12-24 19:19,MA Crossover,BUY,BAC,2,47.405,94.81,,BAC's 10-hour average price ($47.04) is above its 30-hour average ($46.81). This means short-term momentum is stronger than the longer trend — a bullish signal.
 2026-12-25 19:08,Momentum Agent,BUY,MRK,1,138.845,138.85,,"MRK is ranked #4 out of 25 stocks by momentum. It gained 2.07% over the last 10 hours, showing strong upward price pressure."
+2026-12-29 20:33,Momentum Agent,SELL,NFLX,1,63.19,63.19,-1.29,NFLX lost momentum: down 2.70% over the last 10 hours. Selling to avoid further losses.
+2026-12-29 20:33,Momentum Agent,SELL,MRK,1,138.33,138.33,-0.51,MRK lost momentum: down 0.02% over the last 10 hours. Selling to avoid further losses.
+2026-12-29 20:33,RSI Agent,BUY,NFLX,2,63.19,126.38,,"NFLX's RSI is 13.4, which is below 35. RSI below 35 means the stock has been sold off heavily and is considered oversold — statistically likely to bounce back up."
+2026-12-29 20:33,MA Crossover,SELL,NFLX,1,63.19,63.19,1.57,NFLX's 10-hour average ($63.85) dropped below its 30-hour average ($64.16). This crossover is a classic bearish signal — the short-term trend has turned down.
