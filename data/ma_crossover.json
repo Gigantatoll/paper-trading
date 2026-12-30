@@ -1,12 +1,8 @@
 {
   "name": "MA Crossover",
-  "cash": 110.77742385864258,
+  "cash": 327.6275215148926,
   "starting_capital": 600.0,
   "positions": {
-    "WMT": {
-      "shares": 1,
-      "avg_price": 122.26000213623047
-    },
     "XOM": {
       "shares": 1,
       "avg_price": 158.82000732421875
@@ -14,10 +10,6 @@
     "KO": {
       "shares": 1,
       "avg_price": 93.51000213623047
-    },
-    "BAC": {
-      "shares": 2,
-      "avg_price": 47.404998779296875
     }
   },
   "trades": [
@@ -2241,6 +2233,26 @@
       "total": 63.189998626708984,
       "reason": "NFLX's 10-hour average ($63.85) dropped below its 30-hour average ($64.16). This crossover is a classic bearish signal \u2014 the short-term trend has turned down.",
       "trade_pnl": 1.57
+    },
+    {
+      "time": "2026-12-30T19:59:27.978204",
+      "action": "SELL",
+      "symbol": "WMT",
+      "shares": 1,
+      "price": 123.42009735107422,
+      "total": 123.42009735107422,
+      "reason": "WMT's 10-hour average ($123.90) dropped below its 30-hour average ($123.96). This crossover is a classic bearish signal \u2014 the short-term trend has turned down.",
+      "trade_pnl": 1.16
+    },
+    {
+      "time": "2026-12-30T19:59:27.980107",
+      "action": "SELL",
+      "symbol": "BAC",
+      "shares": 2,
+      "price": 46.71500015258789,
+      "total": 93.43000030517578,
+      "reason": "BAC's 10-hour average ($46.94) dropped below its 30-hour average ($47.03). This crossover is a classic bearish signal \u2014 the short-term trend has turned down.",
+      "trade_pnl": -1.38
     }
   ]
 }
