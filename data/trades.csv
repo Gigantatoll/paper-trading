@@ -687,3 +687,4 @@ time,agent,action,symbol,shares,price,total,trade_pnl,reason
 2026-12-30 19:59,RSI Agent,BUY,PEP,1,139.67,139.67,,"PEP's RSI is 26.8, which is below 35. RSI below 35 means the stock has been sold off heavily and is considered oversold — statistically likely to bounce back up."
 2026-12-30 19:59,MA Crossover,SELL,WMT,1,123.4201,123.42,1.16,WMT's 10-hour average ($123.90) dropped below its 30-hour average ($123.96). This crossover is a classic bearish signal — the short-term trend has turned down.
 2026-12-30 19:59,MA Crossover,SELL,BAC,2,46.715,93.43,-1.38,BAC's 10-hour average ($46.94) dropped below its 30-hour average ($47.03). This crossover is a classic bearish signal — the short-term trend has turned down.
+2026-12-31 20:20,MA Crossover,SELL,KO,1,93.2903,93.29,-0.22,KO's 10-hour average ($93.68) dropped below its 30-hour average ($94.29). This crossover is a classic bearish signal — the short-term trend has turned down.
